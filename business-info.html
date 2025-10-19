@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Information</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Business Information</h2>
+        <form id="businessInfoForm">
+            <div class="form-group">
+                <label for="businessName">Name of Business</label>
+                <input type="text" id="businessName" name="businessName" required>
+            </div>
+            <div id="customFieldsContainer"></div>
+            <div class="form-group">
+                <button type="button" id="addFieldButton">+ Add Custom Field</button>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="business-info.js"></script>
+</body>
+</html>

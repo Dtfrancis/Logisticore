@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Bot</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.3.2/papaparse.min.js"></script>
+    <!-- TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <!-- COCO-SSD Model -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+</head>
+<body>
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <h2>Inventory Bot</h2>
+        </div>
+        <div class="chatbot-messages">
+            <div class="message bot-message">Hello! I'm your inventory assistant. How can I help you today?</div>
+        </div>
+        <div id="chartContainer" style="display: none;">
+            <canvas id="inventoryChart"></canvas>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="userInput" placeholder="Type your message...">
+            <button id="sendButton">Send</button>
+        </div>
+        <div class="custom-buttons">
+            <button id="checkInventoryButton">Check Inventory</button>
+            <button id="addItemButton">Add Item</button>
+            <button id="subtractStockButton">Subtract Stock</button>
+        </div>
+        <div class="custom-buttons">
+            <button id="uploadCsvButton">Upload CSV</button>
+            <button id="downloadCsvButton">Download CSV</button>
+            <input type="file" id="csvFileInput" accept=".csv" style="display: none;">
+        </div>
+        <div class="visual-inventory">
+            <h3>Visual Inventory</h3>
+            <div class="custom-buttons">
+                <button id="useCameraButton">Use Camera</button>
+                <button id="uploadImageButton">Upload Image</button>
+                <input type="file" id="imageFileInput" accept="image/*" style="display: none;">
+            </div>
+            <div id="visual-container" style="position: relative; display: none;">
+                <video id="webcam" autoplay playsinline style="display: none; width: 100%;"></video>
+                <img id="uploadedImage" style="display: none; width: 100%;" />
+            </div>
+            <div class="custom-buttons">
+                <button id="countProductsButton" style="display: none;">Count Products</button>
+            </div>
+            <div id="visual-results"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

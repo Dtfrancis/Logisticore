@@ -1,0 +1,14 @@
+{
+  "name": "inventory-chatbot",
+  "version": "1.0.0",
+  "description": "A simple inventory tracking chatbot",
+  "main": "script.js",
+  "scripts": {
+    "start": "http-server -c-1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
